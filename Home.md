@@ -1,0 +1,11 @@
+## Welcome to the Behavior Studio wiki!
+
+Behavior Stuio is a software application that allows you to create, modify, view and save behavior trees in xml-like format.
+
+Behavior Studio is written completely in Python with Qt.
+
+**Requirements:**
+* Python 2.7 or 3.4 (and higher)
+* PySide 1.1.1 and higher (Python bindings for Qt)
+* lxml 3.4.0 and higher
+* sortedcontainers 0.9.7 and higher
