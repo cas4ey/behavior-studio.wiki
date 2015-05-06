@@ -10,4 +10,5 @@ Behavior Studio is written completely in Python with Qt.
 * lxml 3.4.0 and higher
 * sortedcontainers 0.9.5 and higher
 
-To get more information about installation see 
+To get more information about installation see [this page](https://github.com/cas4ey/behavior-studio/wiki/Install).  
+To get started visit [this page](https://github.com/cas4ey/behavior-studio/wiki/Getting-started).
