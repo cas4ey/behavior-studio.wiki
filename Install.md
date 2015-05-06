@@ -1,4 +1,4 @@
-### Installation
+### Install
 
 1. Download and install Python 2.7 or 3.4 (or higher) from [here](https://www.python.org/downloads/).
 2. Install required packages for Python:  
