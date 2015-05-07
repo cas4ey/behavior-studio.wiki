@@ -30,4 +30,4 @@ GNU General Public License for more details.
 You should have received a copy of the GNU General Public License
 along with BehaviorStudio. If not, see <http://www.gnu.org/licenses/>.
 
-A copy of the GNU General Public License can be found in file COPYING.
+A copy of the GNU General Public License can be found in file [COPYING](https://github.com/cas4ey/behavior-studio/blob/master/COPYING).
