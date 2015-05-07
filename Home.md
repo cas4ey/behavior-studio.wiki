@@ -1,6 +1,7 @@
 ## Welcome to the Behavior Studio wiki!
 
-**About:**  
+**About:**
+
 Behavior Stuio is a cross-platform software application (supposed to be... :] it was not yet tested on many platforms) that allows you to create, modify, view and save behavior trees in xml-like format.  
 Behavior Studio is written completely in Python with Qt.  
 ![MainWindow](https://github.com/cas4ey/behavior-studio/blob/master/data/main_window.png)
@@ -14,7 +15,8 @@ Behavior Studio is written completely in Python with Qt.
 To get more information about installation see [this page](https://github.com/cas4ey/behavior-studio/wiki/1.-Install).  
 To get started visit [this page](https://github.com/cas4ey/behavior-studio/wiki/2.-Getting-started).
 
-**License:**  
+**License:**
+
 BehaviorStudio is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
 the Free Software Foundation, either version 3 of the License, or
