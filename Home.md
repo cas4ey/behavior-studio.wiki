@@ -13,3 +13,19 @@ Behavior Studio is written completely in Python with Qt.
 
 To get more information about installation see [this page](https://github.com/cas4ey/behavior-studio/wiki/1.-Install).  
 To get started visit [this page](https://github.com/cas4ey/behavior-studio/wiki/2.-Getting-started).
+
+**License:**  
+BehaviorStudio is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+BehaviorStudio is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with BehaviorStudio. If not, see <http://www.gnu.org/licenses/>.
+
+A copy of the GNU General Public License can be found in file COPYING.
