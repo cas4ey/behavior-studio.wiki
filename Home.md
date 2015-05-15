@@ -2,8 +2,8 @@
 
 **About:**
 
-Behavior Stuio is a cross-platform software application (supposed to be... :] it was not yet tested on many platforms) that allows you to create, modify, view and save behavior trees in xml-like format.  
-Behavior Studio is written completely in Python with Qt.  
+_Behavior Stuio_ is a cross-platform software application (supposed to be... :] it was not yet tested on many platforms) that allows you to create, modify, view and save behavior trees in xml-like format.  
+_Behavior Studio_ is written completely in Python with Qt.  
 ![MainWindow](https://github.com/cas4ey/behavior-studio/blob/master/data/main_window.png)
 
 **Requirements:**
@@ -14,6 +14,10 @@ Behavior Studio is written completely in Python with Qt.
 
 To get more information about installation visit [this page](https://github.com/cas4ey/behavior-studio/wiki/1.-Install).  
 To get started visit [this page](https://github.com/cas4ey/behavior-studio/wiki/2.-Getting-started).
+
+Please, note that _Behavior Studio_ has been tested on next operating systems:  
+- Windows 7 x64;  
+- Fedora 21 Workstation 64-bit;  
 
 **License:**
 
