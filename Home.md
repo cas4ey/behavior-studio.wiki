@@ -8,7 +8,7 @@
 5. [License](https://github.com/cas4ey/behavior-studio/wiki#license)  
 
 ##### About author:  
-Hi! My name is Victor. I'm "Master of Technology" in computer science (Computer Aided Design).  
+Hi! My name is Victor. I'm Master of Technology in computer science (Computer Aided Design).  
 I have been working in the field of simulators and trainers since 2010.
 
 ##### About Behavior Studio:  
