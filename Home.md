@@ -1,7 +1,11 @@
 # Welcome to the Behavior Studio wiki!
 
 Table of contents:  
-1. 
+1. [About author](https://github.com/cas4ey/behavior-studio/wiki#about-author)  
+2. [About Behavior Studio](https://github.com/cas4ey/behavior-studio/wiki#about-behavior-studio)  
+3. [History](https://github.com/cas4ey/behavior-studio/wiki#history)  
+4. [Requirements](https://github.com/cas4ey/behavior-studio/wiki#requirements)  
+5. [License](https://github.com/cas4ey/behavior-studio/wiki#license)
 
 ### About author:
 Hi! My name is Victor. I'm "Master of Technology" in computer science (Computer Aided Design).  
