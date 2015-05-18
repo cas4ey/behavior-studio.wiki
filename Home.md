@@ -14,7 +14,7 @@ _Behavior Studio_ is written completely in Python with Qt.
 
 **History:**
 
-I have started development of _Behavior Studio_ in October 2012 as a useful tool for my work and as a great possibility to learn Python. But it was fully my initiative and I could work on it only in my spare-time, mostly on holidays. And I'm still developing and improving it from time to time. :)  
+I have started development of _Behavior Studio_ in October 2012 as a useful tool for my work and as a great possibility to learn Python. But it was fully my initiative and I could work on it only in my spare-time, mostly on holidays. That's why it has been developed so long. And I'm still developing and improving it from time to time. :)  
 I have decided to put it on github only now (May 2015) and I hope it could be useful and maybe it could help for someone. :)  
 
 **Requirements:**
