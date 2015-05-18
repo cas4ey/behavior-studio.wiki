@@ -1,6 +1,6 @@
 ## Welcome to the Behavior Studio wiki!
 
-**About author:**
+###About author:
 
 Hi! My name is Victor. I'm "Master of Technology" in computer science (Computer Aided Design).  
 I have been working in the field of simulators and trainers since 2010.
