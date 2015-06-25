@@ -9,7 +9,7 @@
 
 ##### About author:  
 Hi! My name is Victor. I'm Master of Technology in computer science (Computer Aided Design).  
-I have been working in the field of simulators and trainers since 2010.
+I have been working in the field of training simulators since 2010.
 
 ##### About Behavior Studio:  
 _Behavior Stuio_ is a cross-platform behavior trees editor (supposed to be cross-platform... :] it was not yet tested on many platforms) that allows you to create, modify, view and save behavior trees in xml-like format.  
