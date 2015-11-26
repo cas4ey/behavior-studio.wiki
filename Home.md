@@ -12,7 +12,7 @@ Hi! My name is Victor. I'm Master of Technology in computer science (Computer Ai
 I have been working in the field of training simulators since 2010.
 
 ##### About Behavior Studio:  
-_Behavior Studio_ is a cross-platform behavior trees editor (supposed to be cross-platform... :] it was not yet tested on many platforms) that allows you to create, modify, view and save behavior trees in xml-like format.  
+_Behavior Studio_ is a cross-platform behavior trees editor (supposed to be cross-platform... :] it was not yet tested on many platforms) that allows you to create, modify, view and save behavior trees in xml format.  
 It is also possible to tune format of output xml files and format of xml files containing tree nodes.  
 _Behavior Studio_ is written completely in Python with Qt.  
 ![MainWindow](https://github.com/cas4ey/behavior-studio/blob/master/data/main_window.png)  
